@@ -10,6 +10,17 @@
       "high": 0.10708160714285714,
       "low": 0.10483839285714286,
       "source": "HISTORICAL_PIVOT"
+    },
+    "NES-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1795906648,
+      "expires": 1795928248,
+      "high": 0.3147642857142858,
+      "low": 0.30800714285714287,
+      "source": "ATR_GUESS_LOW_CONFIDENCE",
+      "spent": true,
+      "spent_at": 1795906650,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
