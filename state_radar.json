@@ -3,14 +3,6 @@
     "ANIME-USDT-SWAP:WATCH:1795803027": 1795803041
   },
   "zones": {
-    "INIT-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1795887740,
-      "expires": 1795909340,
-      "high": 0.10708160714285714,
-      "low": 0.10483839285714286,
-      "source": "HISTORICAL_PIVOT"
-    },
     "NES-USDT-SWAP": {
       "category": "PUMP",
       "created": 1795906648,
@@ -20,6 +12,17 @@
       "source": "ATR_GUESS_LOW_CONFIDENCE",
       "spent": true,
       "spent_at": 1795906650,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "RAVE-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1795923512,
+      "expires": 1795945112,
+      "high": 0.11684325,
+      "low": 0.11561675,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1795923516,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
