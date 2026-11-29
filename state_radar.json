@@ -1,29 +1,67 @@
 {
   "seen": {
-    "ANIME-USDT-SWAP:WATCH:1795803027": 1795803041
+    "ANIME-USDT-SWAP:WATCH:1795803027": 1795803041,
+    "LIT-USDT-SWAP:WATCH:1795955878": 1795955884
   },
   "zones": {
-    "NES-USDT-SWAP": {
+    "CASHCAT-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1795906648,
-      "expires": 1795928248,
-      "high": 0.3147642857142858,
-      "low": 0.30800714285714287,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "spent": true,
-      "spent_at": 1795906650,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "created": 1795955878,
+      "expires": 1795977478,
+      "high": 0.04630064285714285,
+      "low": 0.04513935714285714,
+      "source": "HISTORICAL_PIVOT"
     },
-    "RAVE-USDT-SWAP": {
+    "HYPE-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1795923512,
-      "expires": 1795945112,
-      "high": 0.11684325,
-      "low": 0.11561675,
+      "created": 1795955878,
+      "expires": 1795977478,
+      "high": 63.63181071428571,
+      "low": 63.11818928571429,
       "source": "HISTORICAL_PIVOT",
       "spent": true,
-      "spent_at": 1795923516,
+      "spent_at": 1795955883,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "LIGHT-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1795955878,
+      "expires": 1795977478,
+      "high": 0.1974525,
+      "low": 0.1957475,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "LIT-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1795955820,
+      "created": 1795955878,
+      "expires": 1795977478,
+      "high": 2.7030728571428573,
+      "low": 2.676327142857143,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1795955820,
+      "watch_observed_at": 1795955882,
+      "watch_sent_at": 1795955884,
+      "watch_version": 8
+    },
+    "PEPE-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1795955878,
+      "expires": 1795977478,
+      "high": 3.4644325e-06,
+      "low": 3.4323675e-06,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1795955882,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "ZRO-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1795955878,
+      "expires": 1795977478,
+      "high": 1.0774582142857143,
+      "low": 1.0671417857142858,
+      "source": "HISTORICAL_PIVOT"
     }
   }
 }
