@@ -5,19 +5,27 @@
   "zones": {
     "BTW-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1796006008,
-      "expires": 1796027608,
-      "high": 1.8489000000000002,
-      "low": 1.79478,
+      "created": 1796040960,
+      "expires": 1796062560,
+      "high": 1.7413817857142857,
+      "low": 1.6760182142857145,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "RE-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796040960,
+      "expires": 1796062560,
+      "high": 0.3238866071428571,
+      "low": 0.30969267857142857,
       "source": "ATR_GUESS_LOW_CONFIDENCE"
     },
-    "WCT-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796006008,
-      "expires": 1796027608,
-      "high": 0.02753382142857143,
-      "low": 0.02720617857142857,
-      "source": "HISTORICAL_PIVOT"
+    "ZORA-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796040960,
+      "expires": 1796062560,
+      "high": 0.005062107142857143,
+      "low": 0.004954778571428572,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     }
   }
 }
