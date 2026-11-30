@@ -2,5 +2,22 @@
   "seen": {
     "LIT-USDT-SWAP:WATCH:1795955878": 1795955884
   },
-  "zones": {}
+  "zones": {
+    "BTW-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796006008,
+      "expires": 1796027608,
+      "high": 1.8489000000000002,
+      "low": 1.79478,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "WCT-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796006008,
+      "expires": 1796027608,
+      "high": 0.02753382142857143,
+      "low": 0.02720617857142857,
+      "source": "HISTORICAL_PIVOT"
+    }
+  }
 }
