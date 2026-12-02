@@ -6,13 +6,21 @@
     "TRUMP-USDT-SWAP:WATCH:1796092747": 1796092761
   },
   "zones": {
-    "AT-USDT-SWAP": {
+    "SAHARA-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1796154943,
-      "expires": 1796176543,
-      "high": 0.05583771428571428,
-      "low": 0.05400228571428571,
-      "source": "HISTORICAL_PIVOT"
+      "created": 1796227185,
+      "expires": 1796248785,
+      "high": 0.005095678571428571,
+      "low": 0.005008464285714285,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "SPACE-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796227185,
+      "expires": 1796248785,
+      "high": 0.007714357142857143,
+      "low": 0.007513528571428571,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     }
   }
 }
