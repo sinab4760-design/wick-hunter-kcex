@@ -1,4 +1,35 @@
 {
   "seen": {},
-  "zones": {}
+  "zones": {
+    "BASED-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796377048,
+      "expires": 1796398648,
+      "high": 0.04383789285714285,
+      "low": 0.04312210714285714,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "ENSO-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796377048,
+      "expires": 1796398648,
+      "high": 0.3595703571428571,
+      "low": 0.35542964285714285,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1796377054,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "PI-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796377048,
+      "expires": 1796398648,
+      "high": 0.050011285714285716,
+      "low": 0.04944871428571429,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1796377053,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    }
+  }
 }
