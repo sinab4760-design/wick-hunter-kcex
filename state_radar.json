@@ -1,12 +1,28 @@
 {
   "seen": {},
   "zones": {
-    "MON-USDT-SWAP": {
+    "O-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796433191,
+      "expires": 1796454791,
+      "high": 0.8722232142857143,
+      "low": 0.8312953571428572,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "PARTI-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796433191,
+      "expires": 1796454791,
+      "high": 0.029294142857142855,
+      "low": 0.028165857142857142,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "STRK-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1796408593,
-      "expires": 1796430193,
-      "high": 0.008493589285714285,
-      "low": 0.008316410714285714,
+      "created": 1796433191,
+      "expires": 1796454791,
+      "high": 0.03608060714285714,
+      "low": 0.03451939285714285,
       "source": "HISTORICAL_PIVOT"
     }
   }
