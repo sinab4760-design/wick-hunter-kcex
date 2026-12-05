@@ -1,24 +1,31 @@
 {
   "seen": {
+    "CASHCAT-USDT-SWAP:WATCH:1796494002": 1796515195,
     "LINEA-USDT-SWAP:WATCH:1796494002": 1796494009
   },
   "zones": {
     "CASHCAT-USDT-SWAP": {
       "category": "PUMP",
+      "checked_through": 1796515140,
       "created": 1796494002,
       "expires": 1796515602,
       "high": 0.0492415,
       "low": 0.047778499999999995,
-      "source": "HISTORICAL_PIVOT"
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1796515140,
+      "watch_observed_at": 1796515183,
+      "watch_sent_at": 1796515195,
+      "watch_version": 8
     },
     "LINEA-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1796493960,
+      "checked_through": 1796515140,
       "created": 1796494002,
       "expires": 1796515602,
       "high": 0.0015984857142857143,
       "low": 0.001559514285714286,
       "source": "HISTORICAL_PIVOT",
+      "touch_at": 1796508060,
       "watch_at": 1796493960,
       "watch_observed_at": 1796494007,
       "watch_sent_at": 1796494009,
