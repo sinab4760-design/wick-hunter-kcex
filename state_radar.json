@@ -1,43 +1,93 @@
 {
   "seen": {
     "CASHCAT-USDT-SWAP:WATCH:1796494002": 1796515195,
-    "LINEA-USDT-SWAP:WATCH:1796494002": 1796494009
+    "FARTCOIN-USDT-SWAP:WATCH:1796541394": 1796541410,
+    "LINEA-USDT-SWAP:WATCH:1796494002": 1796494009,
+    "WIF-USDT-SWAP:WATCH:1796541394": 1796541410
   },
   "zones": {
-    "CASHCAT-USDT-SWAP": {
-      "category": "PUMP",
-      "checked_through": 1796515140,
-      "created": 1796494002,
-      "expires": 1796515602,
-      "high": 0.0492415,
-      "low": 0.047778499999999995,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1796515140,
-      "watch_observed_at": 1796515183,
-      "watch_sent_at": 1796515195,
-      "watch_version": 8
-    },
-    "LINEA-USDT-SWAP": {
+    "ARB-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1796515140,
-      "created": 1796494002,
-      "expires": 1796515602,
-      "high": 0.0015984857142857143,
-      "low": 0.001559514285714286,
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 0.10324167857142857,
+      "low": 0.10223832142857142,
       "source": "HISTORICAL_PIVOT",
-      "touch_at": 1796508060,
-      "watch_at": 1796493960,
-      "watch_observed_at": 1796494007,
-      "watch_sent_at": 1796494009,
+      "spent": true,
+      "spent_at": 1796541405,
+      "spent_reason": "ZONE_ALREADY_TOUCHED_THIS_CANDLE"
+    },
+    "FARTCOIN-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1796541360,
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 0.06002392857142857,
+      "low": 0.05935607142857143,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1796541360,
+      "watch_observed_at": 1796541401,
+      "watch_sent_at": 1796541410,
       "watch_version": 8
     },
-    "MAGIC-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1796494002,
-      "expires": 1796515602,
-      "high": 0.06616046428571429,
-      "low": 0.06475953571428572,
+    "GALA-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 0.001273072,
+      "low": 0.001262928,
       "source": "HISTORICAL_PIVOT"
+    },
+    "ICP-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 1.7150714285714286,
+      "low": 1.7009285714285713,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "MEME-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 0.00044029857142857144,
+      "low": 0.00042870142857142854,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1796541395,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "METIS-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 1.974868,
+      "low": 1.959132,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "USELESS-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 0.07627178571428571,
+      "low": 0.07536821428571429,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1796541404,
+      "spent_reason": "ZONE_ALREADY_TOUCHED_THIS_CANDLE"
+    },
+    "WIF-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1796541360,
+      "created": 1796541394,
+      "expires": 1796562994,
+      "high": 0.12394035714285716,
+      "low": 0.12265964285714286,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1796541360,
+      "watch_observed_at": 1796541400,
+      "watch_sent_at": 1796541410,
+      "watch_version": 8
     }
   }
 }
