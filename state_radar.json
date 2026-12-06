@@ -2,92 +2,61 @@
   "seen": {
     "CASHCAT-USDT-SWAP:WATCH:1796494002": 1796515195,
     "FARTCOIN-USDT-SWAP:WATCH:1796541394": 1796541410,
+    "GRASS-USDT-SWAP:WATCH:1796574499": 1796574510,
     "LINEA-USDT-SWAP:WATCH:1796494002": 1796494009,
+    "PIEVERSE-USDT-SWAP:WATCH:1796574499": 1796574510,
     "WIF-USDT-SWAP:WATCH:1796541394": 1796541410
   },
   "zones": {
-    "ARB-USDT-SWAP": {
+    "GRASS-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 0.10324167857142857,
-      "low": 0.10223832142857142,
+      "checked_through": 1796574480,
+      "created": 1796574499,
+      "expires": 1796596099,
+      "high": 0.2651907142857143,
+      "low": 0.2602092857142857,
       "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1796541405,
-      "spent_reason": "ZONE_ALREADY_TOUCHED_THIS_CANDLE"
-    },
-    "FARTCOIN-USDT-SWAP": {
-      "category": "EARLY",
-      "checked_through": 1796541360,
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 0.06002392857142857,
-      "low": 0.05935607142857143,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1796541360,
-      "watch_observed_at": 1796541401,
-      "watch_sent_at": 1796541410,
+      "watch_at": 1796574480,
+      "watch_observed_at": 1796574506,
+      "watch_sent_at": 1796574510,
       "watch_version": 8
     },
-    "GALA-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 0.001273072,
-      "low": 0.001262928,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "ICP-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 1.7150714285714286,
-      "low": 1.7009285714285713,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "MEME-USDT-SWAP": {
+    "JELLYJELLY-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 0.00044029857142857144,
-      "low": 0.00042870142857142854,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1796541395,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "created": 1796574499,
+      "expires": 1796596099,
+      "high": 0.04939910714285714,
+      "low": 0.048086178571428564,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     },
-    "METIS-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 1.974868,
-      "low": 1.959132,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "USELESS-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 0.07627178571428571,
-      "low": 0.07536821428571429,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1796541404,
-      "spent_reason": "ZONE_ALREADY_TOUCHED_THIS_CANDLE"
-    },
-    "WIF-USDT-SWAP": {
-      "category": "EARLY",
-      "checked_through": 1796541360,
-      "created": 1796541394,
-      "expires": 1796562994,
-      "high": 0.12394035714285716,
-      "low": 0.12265964285714286,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1796541360,
-      "watch_observed_at": 1796541400,
-      "watch_sent_at": 1796541410,
+    "PIEVERSE-USDT-SWAP": {
+      "category": "PUMP",
+      "checked_through": 1796574480,
+      "created": 1796574499,
+      "expires": 1796596099,
+      "high": 3.568671428571428,
+      "low": 3.496825714285714,
+      "source": "ATR_GUESS_LOW_CONFIDENCE",
+      "watch_at": 1796574480,
+      "watch_observed_at": 1796574501,
+      "watch_sent_at": 1796574510,
       "watch_version": 8
+    },
+    "RAVE-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796574499,
+      "expires": 1796596099,
+      "high": 0.08510714285714285,
+      "low": 0.08267457142857143,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "ZIL-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1796574499,
+      "expires": 1796596099,
+      "high": 0.0007776982142857142,
+      "low": 0.0007676803571428571,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     }
   }
 }
