@@ -1,36 +1,40 @@
 {
   "seen": {
-    "CASHCAT-USDT-SWAP:WATCH:1796494002": 1796515195,
     "FARTCOIN-USDT-SWAP:WATCH:1796541394": 1796541410,
     "GRASS-USDT-SWAP:WATCH:1796574499": 1796574510,
-    "LINEA-USDT-SWAP:WATCH:1796494002": 1796494009,
     "PIEVERSE-USDT-SWAP:WATCH:1796574499": 1796574510,
     "WIF-USDT-SWAP:WATCH:1796541394": 1796541410
   },
   "zones": {
-    "BSB-USDT-SWAP": {
+    "EDEN-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1796655858,
-      "expires": 1796677458,
-      "high": 0.06472392857142859,
-      "low": 0.06331121428571429,
+      "created": 1796703514,
+      "expires": 1796725114,
+      "high": 0.051736785714285714,
+      "low": 0.05011664285714285,
       "source": "ATR_GUESS_LOW_CONFIDENCE"
     },
-    "INIT-USDT-SWAP": {
+    "IRYS-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1796655858,
-      "expires": 1796677458,
-      "high": 0.11317153571428572,
-      "low": 0.11210846428571429,
-      "source": "HISTORICAL_PIVOT"
+      "created": 1796703514,
+      "expires": 1796725114,
+      "high": 0.012206964285714285,
+      "low": 0.012093035714285714,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1796703527,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     },
-    "SPK-USDT-SWAP": {
+    "LIGHT-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1796655858,
-      "expires": 1796677458,
-      "high": 0.011856178571428571,
-      "low": 0.011743821428571428,
-      "source": "HISTORICAL_PIVOT"
+      "created": 1796703514,
+      "expires": 1796725114,
+      "high": 0.24380500000000002,
+      "low": 0.240395,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1796703523,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
