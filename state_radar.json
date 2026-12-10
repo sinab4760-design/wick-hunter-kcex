@@ -8,30 +8,5 @@
     "PONS-USDT-SWAP:WATCH:1796823150": 1796823169,
     "PUMP-USDT-SWAP:WATCH:1796823150": 1796823170
   },
-  "zones": {
-    "BTW-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1796877147,
-      "expires": 1796898747,
-      "high": 2.481194642857143,
-      "low": 2.4177010714285716,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "ESP-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796877147,
-      "expires": 1796898747,
-      "high": 0.09721764285714286,
-      "low": 0.09612235714285715,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "IRYS-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1796877147,
-      "expires": 1796898747,
-      "high": 0.012355392857142856,
-      "low": 0.012244607142857144,
-      "source": "HISTORICAL_PIVOT"
-    }
-  }
+  "zones": {}
 }
