@@ -5,18 +5,32 @@
     "ROBO-USDT-SWAP:WATCH:1796984115": 1796984131
   },
   "zones": {
-    "BTW-USDT-SWAP": {
+    "AKE-USDT-SWAP": {
       "category": "PUMP",
-      "checked_through": 1797046140,
-      "created": 1797046164,
-      "expires": 1797067764,
-      "high": 5.114614285714286,
-      "low": 5.024917142857143,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "watch_at": 1797046140,
-      "watch_observed_at": 1797046165,
-      "watch_sent_at": 1797046173,
-      "watch_version": 8
+      "created": 1797101516,
+      "expires": 1797123116,
+      "high": 0.0006003775000000001,
+      "low": 0.0005904225,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "INIT-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1797101516,
+      "expires": 1797123116,
+      "high": 0.1688801785714286,
+      "low": 0.16561396428571432,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "MON-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1797101516,
+      "expires": 1797123116,
+      "high": 0.006891092857142856,
+      "low": 0.006786907142857143,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1797101521,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
