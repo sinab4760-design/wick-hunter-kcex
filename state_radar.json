@@ -3,45 +3,13 @@
     "GRVT-USDT-SWAP:WATCH:1797433107": 1797433114
   },
   "zones": {
-    "GRVT-USDT-SWAP": {
-      "category": "PUMP",
-      "checked_through": 1797433080,
-      "created": 1797433107,
-      "expires": 1797454707,
-      "high": 0.13187142857142856,
-      "low": 0.12936971428571428,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "watch_at": 1797433080,
-      "watch_observed_at": 1797433108,
-      "watch_sent_at": 1797433114,
-      "watch_version": 8
-    },
-    "PARTI-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797433107,
-      "expires": 1797454707,
-      "high": 0.03819232142857144,
-      "low": 0.03739953571428572,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "RIVER-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797433107,
-      "expires": 1797454707,
-      "high": 0.9081646428571428,
-      "low": 0.8906353571428571,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "ZIL-USDT-SWAP": {
+    "AXIS-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1797433107,
-      "expires": 1797454707,
-      "high": 0.0007358792857142857,
-      "low": 0.0007239207142857143,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1797433111,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "created": 1797460517,
+      "expires": 1797482117,
+      "high": 0.0554208,
+      "low": 0.0549792,
+      "source": "HISTORICAL_PIVOT"
     }
   }
 }
