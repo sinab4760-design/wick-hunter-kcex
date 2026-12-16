@@ -1,6 +1,13 @@
 {
-  "seen": {
-    "SPACE-USDT-SWAP:WATCH:1797204078": 1797204085
-  },
-  "zones": {}
+  "seen": {},
+  "zones": {
+    "INIT-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1797393017,
+      "expires": 1797414617,
+      "high": 0.16690910714285714,
+      "low": 0.16417089285714284,
+      "source": "HISTORICAL_PIVOT"
+    }
+  }
 }
