@@ -3,35 +3,5 @@
     "AXIS-USDT-SWAP:WATCH:1797460517": 1797475710,
     "GRVT-USDT-SWAP:WATCH:1797433107": 1797433114
   },
-  "zones": {
-    "AEON-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797475695,
-      "expires": 1797497295,
-      "high": 0.01525125,
-      "low": 0.01491575,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "AXIS-USDT-SWAP": {
-      "category": "EARLY",
-      "checked_through": 1797475680,
-      "created": 1797460517,
-      "expires": 1797482117,
-      "high": 0.0554208,
-      "low": 0.0549792,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1797475680,
-      "watch_observed_at": 1797475696,
-      "watch_sent_at": 1797475710,
-      "watch_version": 8
-    },
-    "NOT-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797475695,
-      "expires": 1797497295,
-      "high": 0.0004619946428571428,
-      "low": 0.00044470107142857143,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    }
-  }
+  "zones": {}
 }
