@@ -21,17 +21,9 @@
       "low": 0.06890892857142858,
       "source": "HISTORICAL_PIVOT"
     },
-    "SHELL-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797522229,
-      "expires": 1797543829,
-      "high": 0.03129378571428571,
-      "low": 0.031006214285714286,
-      "source": "HISTORICAL_PIVOT"
-    },
     "WLD-USDT-SWAP": {
       "category": "PUMP",
-      "checked_through": 1797522180,
+      "checked_through": 1797537660,
       "created": 1797522229,
       "expires": 1797543829,
       "high": 0.24127857142857145,
