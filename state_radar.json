@@ -4,5 +4,17 @@
     "GRVT-USDT-SWAP:WATCH:1797433107": 1797433114,
     "WLD-USDT-SWAP:WATCH:1797522229": 1797522241
   },
-  "zones": {}
+  "zones": {
+    "EDEN-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1797561737,
+      "expires": 1797583337,
+      "high": 0.06475228571428572,
+      "low": 0.06350771428571429,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1797561745,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    }
+  }
 }
