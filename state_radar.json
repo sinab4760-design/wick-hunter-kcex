@@ -3,44 +3,5 @@
     "AXIS-USDT-SWAP:WATCH:1797460517": 1797475710,
     "WLD-USDT-SWAP:WATCH:1797522229": 1797522241
   },
-  "zones": {
-    "ARX-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797608077,
-      "expires": 1797629677,
-      "high": 0.21235,
-      "low": 0.20817,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "EDEN-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797608077,
-      "expires": 1797629677,
-      "high": 0.09811642857142858,
-      "low": 0.09409671428571428,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "RAY-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797608077,
-      "expires": 1797629677,
-      "high": 1.241930357142857,
-      "low": 1.229869642857143,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1797608083,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "RIVER-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797608077,
-      "expires": 1797629677,
-      "high": 1.1303571428571428,
-      "low": 1.1036428571428571,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1797608079,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    }
-  }
+  "zones": {}
 }
