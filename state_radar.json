@@ -5,16 +5,13 @@
     "WLD-USDT-SWAP:WATCH:1797522229": 1797522241
   },
   "zones": {
-    "EDEN-USDT-SWAP": {
+    "PI-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1797561737,
-      "expires": 1797583337,
-      "high": 0.06475228571428572,
-      "low": 0.06350771428571429,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1797561745,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "created": 1797583932,
+      "expires": 1797605532,
+      "high": 0.05330992857142857,
+      "low": 0.052730071428571425,
+      "source": "HISTORICAL_PIVOT"
     }
   }
 }
