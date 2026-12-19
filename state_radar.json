@@ -1,6 +1,20 @@
 {
   "seen": {
-    "WLD-USDT-SWAP:WATCH:1797522229": 1797522241
+    "SHELL-USDT-SWAP:WATCH:1797706374": 1797706382
   },
-  "zones": {}
+  "zones": {
+    "SHELL-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1797706320,
+      "created": 1797706374,
+      "expires": 1797727974,
+      "high": 0.03356585714285715,
+      "low": 0.032934142857142856,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1797706320,
+      "watch_observed_at": 1797706379,
+      "watch_sent_at": 1797706382,
+      "watch_version": 8
+    }
+  }
 }
