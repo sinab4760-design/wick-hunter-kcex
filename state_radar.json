@@ -3,5 +3,14 @@
     "AXIS-USDT-SWAP:WATCH:1797460517": 1797475710,
     "WLD-USDT-SWAP:WATCH:1797522229": 1797522241
   },
-  "zones": {}
+  "zones": {
+    "RIVER-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1797647943,
+      "expires": 1797669543,
+      "high": 1.5132732142857144,
+      "low": 1.4778453571428574,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    }
+  }
 }
