@@ -2,30 +2,5 @@
   "seen": {
     "WLD-USDT-SWAP:WATCH:1797522229": 1797522241
   },
-  "zones": {
-    "JELLYJELLY-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797669483,
-      "expires": 1797691083,
-      "high": 0.0789835,
-      "low": 0.07747649999999999,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "RIVER-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797647943,
-      "expires": 1797669543,
-      "high": 1.5132732142857144,
-      "low": 1.4778453571428574,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "WOO-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797669483,
-      "expires": 1797691083,
-      "high": 0.01285145,
-      "low": 0.01272055,
-      "source": "HISTORICAL_PIVOT"
-    }
-  }
+  "zones": {}
 }
