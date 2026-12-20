@@ -5,9 +5,20 @@
     "ZEC-USDT-SWAP:WATCH:1797717188": 1797717203
   },
   "zones": {
+    "DATA-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1797726534,
+      "expires": 1797748134,
+      "high": 0.06405519999999999,
+      "low": 0.0635448,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1797726542,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
     "ENA-USDT-SWAP": {
       "category": "PUMP",
-      "checked_through": 1797717180,
+      "checked_through": 1797726480,
       "created": 1797717188,
       "expires": 1797738788,
       "high": 0.14195214285714283,
@@ -18,9 +29,17 @@
       "watch_sent_at": 1797717202,
       "watch_version": 8
     },
+    "OL-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1797726534,
+      "expires": 1797748134,
+      "high": 0.0027751964285714285,
+      "low": 0.002680360714285714,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
     "SHELL-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1797717180,
+      "checked_through": 1797726480,
       "created": 1797706374,
       "expires": 1797727974,
       "high": 0.03356585714285715,
@@ -33,7 +52,7 @@
     },
     "ZEC-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1797717180,
+      "checked_through": 1797726480,
       "created": 1797717188,
       "expires": 1797738788,
       "high": 695.5712,
