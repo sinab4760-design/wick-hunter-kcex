@@ -1,21 +1,11 @@
 {
   "seen": {
     "ENA-USDT-SWAP:WATCH:1797717188": 1797717202,
+    "RIVER-USDT-SWAP:WATCH:1797744803": 1797764864,
     "SHELL-USDT-SWAP:WATCH:1797706374": 1797706382,
     "ZEC-USDT-SWAP:WATCH:1797717188": 1797717203
   },
   "zones": {
-    "DATA-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797726534,
-      "expires": 1797748134,
-      "high": 0.06405519999999999,
-      "low": 0.0635448,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1797726542,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
     "JCT-USDT-SWAP": {
       "category": "PUMP",
       "created": 1797744803,
@@ -24,21 +14,18 @@
       "low": 0.000997050357142857,
       "source": "ATR_GUESS_LOW_CONFIDENCE"
     },
-    "OL-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797726534,
-      "expires": 1797748134,
-      "high": 0.0027751964285714285,
-      "low": 0.002680360714285714,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
     "RIVER-USDT-SWAP": {
       "category": "PUMP",
+      "checked_through": 1797764820,
       "created": 1797744803,
       "expires": 1797766403,
       "high": 1.3060457142857143,
       "low": 1.2657542857142858,
-      "source": "HISTORICAL_PIVOT"
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1797764820,
+      "watch_observed_at": 1797764860,
+      "watch_sent_at": 1797764864,
+      "watch_version": 8
     }
   }
 }
