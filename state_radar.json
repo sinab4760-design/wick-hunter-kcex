@@ -9,24 +9,28 @@
   "zones": {
     "BIGTIME-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1797796920,
+      "checked_through": 1797809160,
       "created": 1797796931,
       "expires": 1797818531,
       "high": 0.00422182,
       "low": 0.0041881800000000005,
       "source": "HISTORICAL_PIVOT",
+      "touch_at": 1797802380,
       "watch_at": 1797796920,
       "watch_observed_at": 1797796938,
       "watch_sent_at": 1797796941,
       "watch_version": 8
     },
-    "LUNA-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1797782834,
-      "expires": 1797804434,
-      "high": 0.030295357142857145,
-      "low": 0.029812928571428574,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    "RLS-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1797809190,
+      "expires": 1797830790,
+      "high": 0.0009599867857142856,
+      "low": 0.0009484132142857143,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1797809193,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
