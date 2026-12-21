@@ -5,43 +5,7 @@
     "MMT-USDT-SWAP:WATCH:1797845713": 1797845718,
     "RIVER-USDT-SWAP:WATCH:1797744803": 1797764864,
     "SAPIEN-USDT-SWAP:WATCH:1797845713": 1797845718,
-    "SHELL-USDT-SWAP:WATCH:1797706374": 1797706382,
     "ZEC-USDT-SWAP:WATCH:1797717188": 1797717203
   },
-  "zones": {
-    "MMT-USDT-SWAP": {
-      "category": "EARLY",
-      "checked_through": 1797845700,
-      "created": 1797845713,
-      "expires": 1797867313,
-      "high": 0.15739357142857144,
-      "low": 0.15360642857142856,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1797845700,
-      "watch_observed_at": 1797845715,
-      "watch_sent_at": 1797845718,
-      "watch_version": 8
-    },
-    "SAPIEN-USDT-SWAP": {
-      "category": "PUMP",
-      "checked_through": 1797845700,
-      "created": 1797845713,
-      "expires": 1797867313,
-      "high": 0.042876821428571424,
-      "low": 0.04204317857142857,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1797845700,
-      "watch_observed_at": 1797845715,
-      "watch_sent_at": 1797845718,
-      "watch_version": 8
-    },
-    "STABLE-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797845713,
-      "expires": 1797867313,
-      "high": 0.011967392857142857,
-      "low": 0.011812607142857142,
-      "source": "HISTORICAL_PIVOT"
-    }
-  }
+  "zones": {}
 }
