@@ -7,20 +7,6 @@
     "ZEC-USDT-SWAP:WATCH:1797717188": 1797717203
   },
   "zones": {
-    "BIGTIME-USDT-SWAP": {
-      "category": "EARLY",
-      "checked_through": 1797809160,
-      "created": 1797796931,
-      "expires": 1797818531,
-      "high": 0.00422182,
-      "low": 0.0041881800000000005,
-      "source": "HISTORICAL_PIVOT",
-      "touch_at": 1797802380,
-      "watch_at": 1797796920,
-      "watch_observed_at": 1797796938,
-      "watch_sent_at": 1797796941,
-      "watch_version": 8
-    },
     "RLS-USDT-SWAP": {
       "category": "EARLY",
       "created": 1797809190,
