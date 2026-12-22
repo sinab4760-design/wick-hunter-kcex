@@ -5,22 +5,5 @@
     "RIVER-USDT-SWAP:WATCH:1797744803": 1797764864,
     "SAPIEN-USDT-SWAP:WATCH:1797845713": 1797845718
   },
-  "zones": {
-    "BASED-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797903953,
-      "expires": 1797925553,
-      "high": 0.05708744,
-      "low": 0.05663256,
-      "source": "HISTORICAL_PIVOT"
-    },
-    "BCH-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1797903953,
-      "expires": 1797925553,
-      "high": 182.3264,
-      "low": 180.87359999999998,
-      "source": "HISTORICAL_PIVOT"
-    }
-  }
+  "zones": {}
 }
