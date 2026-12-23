@@ -11,5 +11,17 @@
     "XPL-USDT-SWAP:WATCH:1797973574": 1797973595,
     "ZETA-USDT-SWAP:WATCH:1797954501": 1797954513
   },
-  "zones": {}
+  "zones": {
+    "MORPHO-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798058513,
+      "expires": 1798080113,
+      "high": 1.6188496,
+      "low": 1.6059504,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798058522,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    }
+  }
 }
