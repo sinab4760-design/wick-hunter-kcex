@@ -12,26 +12,15 @@
     "ZETA-USDT-SWAP:WATCH:1797954501": 1797954513
   },
   "zones": {
-    "MORPHO-USDT-SWAP": {
+    "CHZ-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1798058513,
-      "expires": 1798080113,
-      "high": 1.6188496,
-      "low": 1.6059504,
+      "created": 1798096328,
+      "expires": 1798117928,
+      "high": 0.00662925,
+      "low": 0.00656875,
       "source": "HISTORICAL_PIVOT",
       "spent": true,
-      "spent_at": 1798058522,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "STRN-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1798073737,
-      "expires": 1798095337,
-      "high": 0.048061714285714284,
-      "low": 0.04723828571428571,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798073742,
+      "spent_at": 1798096335,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
