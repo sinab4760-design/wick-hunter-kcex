@@ -22,6 +22,17 @@
       "spent": true,
       "spent_at": 1798058522,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "STRN-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798073737,
+      "expires": 1798095337,
+      "high": 0.048061714285714284,
+      "low": 0.04723828571428571,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798073742,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
