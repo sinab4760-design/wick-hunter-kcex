@@ -1,10 +1,21 @@
 {
   "seen": {
-    "APR-USDT-SWAP:WATCH:1797973574": 1797988841,
-    "BEAT-USDT-SWAP:WATCH:1797973574": 1797988841,
-    "H-USDT-SWAP:WATCH:1797973574": 1797988841,
     "ONE-USDT-SWAP:WATCH:1798011008": 1798011021,
-    "USELESS-USDT-SWAP:WATCH:1797973574": 1797988842
+    "TRUST-USDT-SWAP:WATCH:1798181914": 1798181923
   },
-  "zones": {}
+  "zones": {
+    "TRUST-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1798181880,
+      "created": 1798181914,
+      "expires": 1798203514,
+      "high": 0.08479728571428571,
+      "low": 0.08410271428571428,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798181880,
+      "watch_observed_at": 1798181920,
+      "watch_sent_at": 1798181923,
+      "watch_version": 8
+    }
+  }
 }
