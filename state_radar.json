@@ -1,6 +1,7 @@
 {
   "seen": {
     "KGEN-USDT-SWAP:WATCH:1798209586": 1798209597,
+    "OPN-USDT-SWAP:WATCH:1798209586": 1798229537,
     "TRUST-USDT-SWAP:WATCH:1798181914": 1798181923
   },
   "zones": {
@@ -10,7 +11,10 @@
       "expires": 1798231186,
       "high": 0.05296178571428572,
       "low": 0.051451642857142856,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
+      "source": "ATR_GUESS_LOW_CONFIDENCE",
+      "spent": true,
+      "spent_at": 1798229527,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     },
     "BASED-USDT-SWAP": {
       "category": "EARLY",
@@ -36,7 +40,7 @@
     },
     "KGEN-USDT-SWAP": {
       "category": "PUMP",
-      "checked_through": 1798209540,
+      "checked_through": 1798229520,
       "created": 1798209586,
       "expires": 1798231186,
       "high": 0.06599821428571429,
@@ -49,11 +53,16 @@
     },
     "OPN-USDT-SWAP": {
       "category": "EARLY",
+      "checked_through": 1798229520,
       "created": 1798209586,
       "expires": 1798231186,
       "high": 0.02409292857142857,
       "low": 0.02388707142857143,
-      "source": "HISTORICAL_PIVOT"
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798229520,
+      "watch_observed_at": 1798229529,
+      "watch_sent_at": 1798229537,
+      "watch_version": 8
     },
     "TIA-USDT-SWAP": {
       "category": "EARLY",
