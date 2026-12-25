@@ -1,21 +1,70 @@
 {
   "seen": {
-    "ONE-USDT-SWAP:WATCH:1798011008": 1798011021,
+    "KGEN-USDT-SWAP:WATCH:1798209586": 1798209597,
     "TRUST-USDT-SWAP:WATCH:1798181914": 1798181923
   },
   "zones": {
-    "TRUST-USDT-SWAP": {
+    "AT-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1798209586,
+      "expires": 1798231186,
+      "high": 0.05296178571428572,
+      "low": 0.051451642857142856,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "BASED-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1798181880,
-      "created": 1798181914,
-      "expires": 1798203514,
-      "high": 0.08479728571428571,
-      "low": 0.08410271428571428,
+      "created": 1798209586,
+      "expires": 1798231186,
+      "high": 0.06145707142857143,
+      "low": 0.06078292857142857,
       "source": "HISTORICAL_PIVOT",
-      "watch_at": 1798181880,
-      "watch_observed_at": 1798181920,
-      "watch_sent_at": 1798181923,
+      "spent": true,
+      "spent_at": 1798209592,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "CC-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798209586,
+      "expires": 1798231186,
+      "high": 0.08558096,
+      "low": 0.08489904,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798209593,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "KGEN-USDT-SWAP": {
+      "category": "PUMP",
+      "checked_through": 1798209540,
+      "created": 1798209586,
+      "expires": 1798231186,
+      "high": 0.06599821428571429,
+      "low": 0.06513235714285714,
+      "source": "ATR_GUESS_LOW_CONFIDENCE",
+      "watch_at": 1798209540,
+      "watch_observed_at": 1798209589,
+      "watch_sent_at": 1798209597,
       "watch_version": 8
+    },
+    "OPN-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798209586,
+      "expires": 1798231186,
+      "high": 0.02409292857142857,
+      "low": 0.02388707142857143,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "TIA-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798209586,
+      "expires": 1798231186,
+      "high": 0.2506988,
+      "low": 0.2487012,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798209595,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
