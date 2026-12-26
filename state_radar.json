@@ -2,35 +2,22 @@
   "seen": {
     "KGEN-USDT-SWAP:WATCH:1798209586": 1798209597,
     "OPN-USDT-SWAP:WATCH:1798209586": 1798229537,
+    "TAO-USDT-SWAP:WATCH:1798288662": 1798288668,
     "TRUST-USDT-SWAP:WATCH:1798181914": 1798181923
   },
   "zones": {
-    "AT-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1798243766,
-      "expires": 1798265366,
-      "high": 0.06495821428571429,
-      "low": 0.06286035714285713,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "LIT-USDT-SWAP": {
+    "TAO-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1798264481,
-      "expires": 1798286081,
-      "high": 2.646653214285714,
-      "low": 2.6243467857142857,
+      "checked_through": 1798288620,
+      "created": 1798288662,
+      "expires": 1798310262,
+      "high": 180.94757142857145,
+      "low": 179.27242857142858,
       "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798264487,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "ME-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1798264481,
-      "expires": 1798286081,
-      "high": 0.037861607142857134,
-      "low": 0.036625678571428566,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
+      "watch_at": 1798288620,
+      "watch_observed_at": 1798288666,
+      "watch_sent_at": 1798288668,
+      "watch_version": 8
     }
   }
 }
