@@ -12,6 +12,25 @@
       "high": 0.06495821428571429,
       "low": 0.06286035714285713,
       "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "LIT-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798264481,
+      "expires": 1798286081,
+      "high": 2.646653214285714,
+      "low": 2.6243467857142857,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798264487,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "ME-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1798264481,
+      "expires": 1798286081,
+      "high": 0.037861607142857134,
+      "low": 0.036625678571428566,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     }
   }
 }
