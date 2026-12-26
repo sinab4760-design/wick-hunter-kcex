@@ -6,6 +6,17 @@
     "TRUST-USDT-SWAP:WATCH:1798181914": 1798181923
   },
   "zones": {
+    "GRVT-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798319692,
+      "expires": 1798341292,
+      "high": 0.1281744642857143,
+      "low": 0.12712553571428573,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798319696,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
     "NIGHT-USDT-SWAP": {
       "category": "EARLY",
       "created": 1798307444,
@@ -24,23 +35,6 @@
       "high": 0.0013026571428571428,
       "low": 0.0012633085714285714,
       "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "TAO-USDT-SWAP": {
-      "break_at": 1798302360,
-      "break_late_skipped": true,
-      "break_price": 178.01,
-      "category": "EARLY",
-      "checked_through": 1798307400,
-      "created": 1798288662,
-      "expires": 1798310262,
-      "high": 180.94757142857145,
-      "low": 179.27242857142858,
-      "source": "HISTORICAL_PIVOT",
-      "touch_at": 1798302180,
-      "watch_at": 1798288620,
-      "watch_observed_at": 1798288666,
-      "watch_sent_at": 1798288668,
-      "watch_version": 8
     }
   }
 }
