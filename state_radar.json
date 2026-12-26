@@ -7,73 +7,11 @@
   "zones": {
     "AT-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1798209586,
-      "expires": 1798231186,
-      "high": 0.05296178571428572,
-      "low": 0.051451642857142856,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "spent": true,
-      "spent_at": 1798229527,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "BASED-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1798209586,
-      "expires": 1798231186,
-      "high": 0.06145707142857143,
-      "low": 0.06078292857142857,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798209592,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "CC-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1798209586,
-      "expires": 1798231186,
-      "high": 0.08558096,
-      "low": 0.08489904,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798209593,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "KGEN-USDT-SWAP": {
-      "category": "PUMP",
-      "checked_through": 1798229520,
-      "created": 1798209586,
-      "expires": 1798231186,
-      "high": 0.06599821428571429,
-      "low": 0.06513235714285714,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "watch_at": 1798209540,
-      "watch_observed_at": 1798209589,
-      "watch_sent_at": 1798209597,
-      "watch_version": 8
-    },
-    "OPN-USDT-SWAP": {
-      "category": "EARLY",
-      "checked_through": 1798229520,
-      "created": 1798209586,
-      "expires": 1798231186,
-      "high": 0.02409292857142857,
-      "low": 0.02388707142857143,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1798229520,
-      "watch_observed_at": 1798229529,
-      "watch_sent_at": 1798229537,
-      "watch_version": 8
-    },
-    "TIA-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1798209586,
-      "expires": 1798231186,
-      "high": 0.2506988,
-      "low": 0.2487012,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798209595,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "created": 1798243766,
+      "expires": 1798265366,
+      "high": 0.06495821428571429,
+      "low": 0.06286035714285713,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     }
   }
 }
