@@ -1,11 +1,48 @@
 {
   "seen": {
+    "DOS-USDT-SWAP:WATCH:1798332969": 1798332976,
     "KGEN-USDT-SWAP:WATCH:1798209586": 1798209597,
     "OPN-USDT-SWAP:WATCH:1798209586": 1798229537,
+    "SLX-USDT-SWAP:WATCH:1798332969": 1798332976,
     "TAO-USDT-SWAP:WATCH:1798288662": 1798288668,
     "TRUST-USDT-SWAP:WATCH:1798181914": 1798181923
   },
   "zones": {
+    "API3-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798332969,
+      "expires": 1798354569,
+      "high": 0.1572264,
+      "low": 0.1559736,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798332973,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "BIGTIME-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1798332969,
+      "expires": 1798354569,
+      "high": 0.004720803571428571,
+      "low": 0.004657239285714285,
+      "source": "ATR_GUESS_LOW_CONFIDENCE",
+      "spent": true,
+      "spent_at": 1798332971,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "DOS-USDT-SWAP": {
+      "category": "PUMP",
+      "checked_through": 1798332960,
+      "created": 1798332969,
+      "expires": 1798354569,
+      "high": 0.06090842857142857,
+      "low": 0.06025157142857143,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798332960,
+      "watch_observed_at": 1798332973,
+      "watch_sent_at": 1798332976,
+      "watch_version": 8
+    },
     "GRVT-USDT-SWAP": {
       "category": "EARLY",
       "created": 1798319692,
@@ -17,24 +54,26 @@
       "spent_at": 1798319696,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     },
-    "NIGHT-USDT-SWAP": {
+    "SLX-USDT-SWAP": {
       "category": "EARLY",
-      "created": 1798307444,
-      "expires": 1798329044,
-      "high": 0.038119872,
-      "low": 0.037816128000000004,
+      "checked_through": 1798332960,
+      "created": 1798332969,
+      "expires": 1798354569,
+      "high": 0.02300164,
+      "low": 0.02281836,
       "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798307450,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "watch_at": 1798332960,
+      "watch_observed_at": 1798332974,
+      "watch_sent_at": 1798332976,
+      "watch_version": 8
     },
-    "RLS-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1798307444,
-      "expires": 1798329044,
-      "high": 0.0013026571428571428,
-      "low": 0.0012633085714285714,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    "ZKP-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798332969,
+      "expires": 1798354569,
+      "high": 0.023393200000000003,
+      "low": 0.0232068,
+      "source": "HISTORICAL_PIVOT"
     }
   }
 }
