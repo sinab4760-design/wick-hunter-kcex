@@ -9,26 +9,16 @@
     "ZIL-USDT-SWAP:WATCH:1798398063": 1798398074
   },
   "zones": {
-    "EGLD-USDT-SWAP": {
+    "H-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1798425000,
-      "created": 1798425060,
-      "expires": 1798446660,
-      "high": 2.4799,
-      "low": 2.4601,
+      "created": 1798453042,
+      "expires": 1798474642,
+      "high": 0.004142421428571428,
+      "low": 0.004087578571428572,
       "source": "HISTORICAL_PIVOT",
-      "watch_at": 1798425000,
-      "watch_observed_at": 1798425063,
-      "watch_sent_at": 1798425064,
-      "watch_version": 8
-    },
-    "XDP-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1798425060,
-      "expires": 1798446660,
-      "high": 0.012449378571428572,
-      "low": 0.012222621428571428,
-      "source": "HISTORICAL_PIVOT"
+      "spent": true,
+      "spent_at": 1798453044,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
