@@ -1,37 +1,58 @@
 {
   "seen": {
     "AXIS-USDT-SWAP:WATCH:1798398063": 1798411814,
-    "DOS-USDT-SWAP:WATCH:1798332969": 1798332976,
+    "CRV-USDT-SWAP:WATCH:1798515132": 1798515147,
     "EGLD-USDT-SWAP:WATCH:1798425060": 1798425064,
     "HUMA-USDT-SWAP:WATCH:1798354674": 1798354683,
     "PUMP-USDT-SWAP:WATCH:1798491341": 1798491347,
-    "SLX-USDT-SWAP:WATCH:1798332969": 1798332976,
+    "W-USDT-SWAP:WATCH:1798515132": 1798515147,
     "ZIL-USDT-SWAP:WATCH:1798398063": 1798398074
   },
   "zones": {
-    "PUMP-USDT-SWAP": {
+    "BILL-USDT-SWAP": {
       "category": "EARLY",
-      "checked_through": 1798491300,
-      "created": 1798491341,
-      "expires": 1798512941,
-      "high": 0.0033731892857142855,
-      "low": 0.0033368107142857143,
+      "created": 1798515132,
+      "expires": 1798536732,
+      "high": 0.0034505142857142856,
+      "low": 0.003401485714285714,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "CRV-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1798515120,
+      "created": 1798515132,
+      "expires": 1798536732,
+      "high": 0.13616785714285715,
+      "low": 0.13483214285714287,
       "source": "HISTORICAL_PIVOT",
-      "watch_at": 1798491300,
-      "watch_observed_at": 1798491344,
-      "watch_sent_at": 1798491347,
+      "watch_at": 1798515120,
+      "watch_observed_at": 1798515145,
+      "watch_sent_at": 1798515147,
       "watch_version": 8
     },
-    "ZEC-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1798491341,
-      "expires": 1798512941,
-      "high": 815.10825,
-      "low": 808.2717500000001,
+    "TRUST-USDT-SWAP": {
+      "category": "PUMP",
+      "created": 1798515132,
+      "expires": 1798536732,
+      "high": 0.10783960714285715,
+      "low": 0.10542039285714286,
       "source": "HISTORICAL_PIVOT",
       "spent": true,
-      "spent_at": 1798491345,
+      "spent_at": 1798515134,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "W-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1798515120,
+      "created": 1798515132,
+      "expires": 1798536732,
+      "high": 0.006121388,
+      "low": 0.006072612,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798515120,
+      "watch_observed_at": 1798515143,
+      "watch_sent_at": 1798515147,
+      "watch_version": 8
     }
   }
 }
