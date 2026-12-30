@@ -1,39 +1,23 @@
 {
   "seen": {
     "CRV-USDT-SWAP:WATCH:1798515132": 1798515147,
+    "POPCAT-USDT-SWAP:WATCH:1798643976": 1798643986,
     "PUMP-USDT-SWAP:WATCH:1798491341": 1798491347,
     "W-USDT-SWAP:WATCH:1798515132": 1798515147
   },
   "zones": {
-    "ACT-USDT-SWAP": {
+    "POPCAT-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1798615018,
-      "expires": 1798636618,
-      "high": 0.0075245892857142855,
-      "low": 0.007433682142857143,
+      "checked_through": 1798643940,
+      "created": 1798643976,
+      "expires": 1798665576,
+      "high": 0.02647803571428571,
+      "low": 0.026106392857142856,
       "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "spent": true,
-      "spent_at": 1798615025,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
-    },
-    "METIS-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1798615018,
-      "expires": 1798636618,
-      "high": 2.1406428571428573,
-      "low": 2.0862714285714286,
-      "source": "ATR_GUESS_LOW_CONFIDENCE"
-    },
-    "USELESS-USDT-SWAP": {
-      "category": "EARLY",
-      "created": 1798615018,
-      "expires": 1798636618,
-      "high": 0.114231,
-      "low": 0.11288899999999999,
-      "source": "HISTORICAL_PIVOT",
-      "spent": true,
-      "spent_at": 1798615027,
-      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+      "watch_at": 1798643940,
+      "watch_observed_at": 1798643980,
+      "watch_sent_at": 1798643986,
+      "watch_version": 8
     }
   }
 }
