@@ -1,22 +1,58 @@
 {
   "seen": {
+    "COMP-USDT-SWAP:WATCH:1798666202": 1798666213,
     "CRV-USDT-SWAP:WATCH:1798515132": 1798515147,
+    "MASK-USDT-SWAP:WATCH:1798666202": 1798666213,
     "POPCAT-USDT-SWAP:WATCH:1798643976": 1798643986,
-    "PUMP-USDT-SWAP:WATCH:1798491341": 1798491347,
+    "SAND-USDT-SWAP:WATCH:1798666202": 1798666212,
     "W-USDT-SWAP:WATCH:1798515132": 1798515147
   },
   "zones": {
-    "POPCAT-USDT-SWAP": {
+    "COMP-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1798666200,
+      "created": 1798666202,
+      "expires": 1798687802,
+      "high": 10.372323999999999,
+      "low": 10.289676,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798666200,
+      "watch_observed_at": 1798666210,
+      "watch_sent_at": 1798666213,
+      "watch_version": 8
+    },
+    "ENJ-USDT-SWAP": {
       "category": "PUMP",
-      "checked_through": 1798643940,
-      "created": 1798643976,
-      "expires": 1798665576,
-      "high": 0.02647803571428571,
-      "low": 0.026106392857142856,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "watch_at": 1798643940,
-      "watch_observed_at": 1798643980,
-      "watch_sent_at": 1798643986,
+      "created": 1798666202,
+      "expires": 1798687802,
+      "high": 0.028933749999999998,
+      "low": 0.02695925,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
+    },
+    "MASK-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1798666200,
+      "created": 1798666202,
+      "expires": 1798687802,
+      "high": 0.21646240000000003,
+      "low": 0.2147376,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798666200,
+      "watch_observed_at": 1798666211,
+      "watch_sent_at": 1798666213,
+      "watch_version": 8
+    },
+    "SAND-USDT-SWAP": {
+      "category": "EARLY",
+      "checked_through": 1798666200,
+      "created": 1798666202,
+      "expires": 1798687802,
+      "high": 0.028726892857142857,
+      "low": 0.028473107142857144,
+      "source": "HISTORICAL_PIVOT",
+      "watch_at": 1798666200,
+      "watch_observed_at": 1798666208,
+      "watch_sent_at": 1798666212,
       "watch_version": 8
     }
   }
