@@ -6,13 +6,16 @@
     "SAND-USDT-SWAP:WATCH:1798666202": 1798666212
   },
   "zones": {
-    "ZAMA-USDT-SWAP": {
+    "CNPY-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1798707581,
-      "expires": 1798729181,
-      "high": 0.04483239285714286,
-      "low": 0.04324760714285714,
-      "source": "HISTORICAL_PIVOT"
+      "created": 1798736757,
+      "expires": 1798758357,
+      "high": 0.060814428571428575,
+      "low": 0.05848557142857143,
+      "source": "HISTORICAL_PIVOT",
+      "spent": true,
+      "spent_at": 1798736758,
+      "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
     }
   }
 }
