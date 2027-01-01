@@ -6,16 +6,32 @@
     "SAND-USDT-SWAP:WATCH:1798666202": 1798666212
   },
   "zones": {
-    "CNPY-USDT-SWAP": {
-      "category": "PUMP",
-      "created": 1798736757,
-      "expires": 1798758357,
-      "high": 0.060814428571428575,
-      "low": 0.05848557142857143,
+    "ACU-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798773407,
+      "expires": 1798795007,
+      "high": 0.11288917857142858,
+      "low": 0.11139082142857143,
+      "source": "HISTORICAL_PIVOT"
+    },
+    "AEVO-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798773407,
+      "expires": 1798795007,
+      "high": 0.0150505,
+      "low": 0.0149295,
       "source": "HISTORICAL_PIVOT",
       "spent": true,
-      "spent_at": 1798736758,
+      "spent_at": 1798773412,
       "spent_reason": "PRIOR_ZONE_WICK_IN_LOOKBACK"
+    },
+    "BICO-USDT-SWAP": {
+      "category": "EARLY",
+      "created": 1798773407,
+      "expires": 1798795007,
+      "high": 0.007151182142857143,
+      "low": 0.007078817857142857,
+      "source": "HISTORICAL_PIVOT"
     }
   }
 }
