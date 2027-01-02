@@ -10,39 +10,21 @@
     "UP-USDT-SWAP:WATCH:1798829946": 1798829961
   },
   "zones": {
-    "CNPY-USDT-SWAP": {
+    "AVNT-USDT-SWAP": {
       "category": "PUMP",
-      "created": 1798829946,
-      "expires": 1798851546,
-      "high": 0.07406321428571429,
-      "low": 0.07115135714285716,
+      "created": 1798873625,
+      "expires": 1798895225,
+      "high": 0.06640285714285715,
+      "low": 0.06386342857142857,
       "source": "ATR_GUESS_LOW_CONFIDENCE"
     },
-    "PIEVERSE-USDT-SWAP": {
+    "JELLYJELLY-USDT-SWAP": {
       "category": "PUMP",
-      "checked_through": 1798850100,
-      "created": 1798829946,
-      "expires": 1798851546,
-      "high": 4.7006875,
-      "low": 4.6103225,
-      "source": "ATR_GUESS_LOW_CONFIDENCE",
-      "watch_at": 1798829940,
-      "watch_observed_at": 1798829951,
-      "watch_sent_at": 1798829961,
-      "watch_version": 8
-    },
-    "UP-USDT-SWAP": {
-      "category": "PUMP",
-      "checked_through": 1798850100,
-      "created": 1798829946,
-      "expires": 1798851546,
-      "high": 0.02565742857142857,
-      "low": 0.02524257142857143,
-      "source": "HISTORICAL_PIVOT",
-      "watch_at": 1798829940,
-      "watch_observed_at": 1798829950,
-      "watch_sent_at": 1798829961,
-      "watch_version": 8
+      "created": 1798873625,
+      "expires": 1798895225,
+      "high": 0.04325696428571428,
+      "low": 0.042066607142857135,
+      "source": "ATR_GUESS_LOW_CONFIDENCE"
     }
   }
 }
